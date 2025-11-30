@@ -1,0 +1,56 @@
+#chatbot {
+  width: 100vh;
+  height: 400px;
+  
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 18px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background: #2e7d32;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 12px 12px 0 0;
+}
+
+#messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+.message {
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.user {
+  background: #e8f5e9;
+  text-align: right;
+}
+
+.bot {
+  background: #f1f8e9;
+}
+.input-box {
+  display: flex;
+  border-top: 1px solid #ccc;
+}
+input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+}
+button {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
